@@ -60,7 +60,7 @@ Abra `bicicletas_compartilhadas.ipynb` no Jupyter e execute as células em ordem
 
 ## ▶️ Apresentação e Defesa do Código
 
-[**Assista à apresentação no YouTube**](insira_seu_link_do_youtube_aqui_antes_de_enviar)
+[**Assista à apresentação no YouTube**](https://www.youtube.com/watch?v=ZHpDGDHB1tE)
 =======
 # 🚲 EP2 - Simulação de Eventos Discretos: Bicicletas Compartilhadas
 
