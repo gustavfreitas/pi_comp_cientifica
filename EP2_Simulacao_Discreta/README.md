@@ -101,4 +101,3 @@ Abra o seu terminal e execute o seguinte comando:
 No vídeo abaixo, demonstramos a explicação teórica do problema, os blocos matemáticos construídos no SimPy e a nossa conclusão sobre qual seria o dimensionamento ideal de recursos para o sistema:
 
 [**Assista à apresentação no YouTube**](https://www.youtube.com/watch?v=ZHpDGDHB1tE)
->>>>>>> dc3dfb7a719c24dfa79a2e69188667009852e209
