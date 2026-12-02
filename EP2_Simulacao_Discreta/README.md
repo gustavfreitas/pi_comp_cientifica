@@ -6,7 +6,7 @@ Entrega do Exercício-Programa 2 (EP2) de Computação Científica. Usa a biblio
 **Integrantes do Grupo:**
 * Gustavo Souza Freitas
 * Miguel Hakira Mendes Kato
-* Gabriel Mendes
+* Gabriel Martins
 
 ---
 
@@ -38,23 +38,36 @@ Para cada cenário o notebook gera os gráficos exigidos: tamanho das filas, usu
 
 Os parâmetros marcados como "estimativa" no notebook (seção 1.5) não vêm de dados reais; as comparações entre configurações são mais confiáveis do que os valores absolutos.
 
+---
+
+## 📑 Resumo da Apresentação (Slides)
+
+O material de apresentação (`Apresentação EP_02.pptx`) está estruturado em 7 slides seguindo a linha de defesa do projeto:
+
+1. **Capa:** Identificação do tema, ferramentas (Python + SimPy) e integrantes do grupo.
+2. **Slide 1 — Contexto e Problema Real:** Escala de referência em São Paulo (~241 estações e 2.700 bicicletas) e a formação simultânea de filas de retirada (origem vazia) e devolução (destino lotado) nos fluxos assimétricos manhã/tarde.
+3. **Slide 2 — Modelagem como Sistema de Filas:** Mapeamento conceitual para o SimPy (Usuário, Bicicleta como servidor móvel, filas FIFO, `FilterStore` para docas finitas, desistência/desvio, manutenção e caminhão compartilhado).
+4. **Slide 3 — Embasamento e Distribuições:** Fontes bibliográficas (GBFS v3.0, EESC/USP e Bike Itaú/Tembici) e formulação estocástica (Processo de Poisson Não Homogêneo para chegadas e Lognormal Bimodal truncada em 60 min para viagens).
+5. **Slide 4 — Experimentos e Cenários Simulados:** Comparação estatística (30 réplicas, IC 95%) entre Caso Base (98,7%), Caso Médio / com Volume (94,7%) e Caso Extremo (78,5%), acompanhada da demonstração prática do código.
+6. **Slide 5 — Conclusões e Dimensionamento Ideal:** Síntese das quatro recomendações operacionais extraídas das varreduras de parâmetros.
+7. **Encerramento:** Considerações finais e abertura para arguição.
+
+---
+
+## 🤖 Declaração de Uso de Inteligência Artificial
+
+Em conformidade com as boas práticas acadêmicas, registramos de forma transparente como ferramentas de Inteligência Artificial foram utilizadas neste trabalho:
+
+* **Finalidade:** A IA foi empregada exclusivamente como ferramenta de apoio didático e de estruturação inicial — especificamente para compreender como organizar a arquitetura orientada a objetos (classe `Sistema`, classe `Estacao` e `dataclass` `Params`), estruturar o fluxo de eventos discretos no SimPy e organizar a divisão lógica entre os cenários experimentais (**Caso Base**, **Caso Médio / com Volume** e **Caso Extremo**).
+* **Autoria e Validação:** Toda a parametrização baseada na literatura, a implementação detalhada das regras de negócio (como o cancelamento de requisições pendentes, o cálculo de recuperação pós-pico e as varreduras de grade), a execução das réplicas estatísticas, a análise crítica dos resultados e a elaboração dos slides foram conduzidas, verificadas e validadas integralmente pelos integrantes do grupo.
+
+---
+
 ## 📚 Fontes
 
 1. MobilityData. *General Bikeshare Feed Specification (GBFS)* v3.0 — https://gbfs.org/documentation/reference/ (usada como inspiração para o estado da estação: capacidade, bicicletas e vagas disponíveis; não fornece dados de demanda)
 2. Bigatão, G. L.; Cunha, A. L. B. N. *Análise do padrão de viagens feitas por bicicletas elétricas e convencionais em um sistema de compartilhamento de bicicletas na cidade de São Paulo*. EESC/USP — https://repositorio.usp.br/directbitstream/e13e5dc3-9dea-4995-a591-a3884eae8f1f/4481-11592-1-PB.pdf (picos de horário, duração das viagens, volume anual)
 3. Bike Itaú / Tembici. *Aluguel de bicicleta em São Paulo* — https://bikeitau.com.br/sao-paulo/ (241 estações, 2.700 bicicletas, limites de tempo das viagens)
-
----
-
-## 🛠️ Como Executar o Projeto
-
-**Google Colab (recomendado):** envie `bicicletas_compartilhadas.ipynb` para o Colab e use *Ambiente de execução → Executar tudo*. A primeira célula instala o SimPy se necessário. A execução completa leva cerca de 1 minuto.
-
-**Localmente:**
-```
-pip install simpy numpy pandas matplotlib scipy
-```
-Abra `bicicletas_compartilhadas.ipynb` no Jupyter e execute as células em ordem. Os resultados são reprodutíveis (cada simulação usa sua própria semente).
 
 ---
 
