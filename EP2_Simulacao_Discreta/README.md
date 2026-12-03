@@ -54,15 +54,6 @@ O material de apresentação (`Apresentação EP_02.pptx`) está estruturado em 
 
 ---
 
-## 🤖 Declaração de Uso de Inteligência Artificial
-
-Em conformidade com as boas práticas acadêmicas, registramos de forma transparente como ferramentas de Inteligência Artificial foram utilizadas neste trabalho:
-
-* **Finalidade:** A IA foi empregada exclusivamente como ferramenta de apoio didático e de estruturação inicial — especificamente para compreender como organizar a arquitetura orientada a objetos (classe `Sistema`, classe `Estacao` e `dataclass` `Params`), estruturar o fluxo de eventos discretos no SimPy e organizar a divisão lógica entre os cenários experimentais (**Caso Base**, **Caso Médio / com Volume** e **Caso Extremo**).
-* **Autoria e Validação:** Toda a parametrização baseada na literatura, a implementação detalhada das regras de negócio (como o cancelamento de requisições pendentes, o cálculo de recuperação pós-pico e as varreduras de grade), a execução das réplicas estatísticas, a análise crítica dos resultados e a elaboração dos slides foram conduzidas, verificadas e validadas integralmente pelos integrantes do grupo.
-
----
-
 ## 📚 Fontes
 
 1. MobilityData. *General Bikeshare Feed Specification (GBFS)* v3.0 — https://gbfs.org/documentation/reference/ (usada como inspiração para o estado da estação: capacidade, bicicletas e vagas disponíveis; não fornece dados de demanda)
